@@ -5,6 +5,6 @@ httpx>=0.23.0
 websockets>=11.0.3
 Pillow>=10.0.0
 APScheduler>=3.10.4
-duckduckgo-search>=6.3.0
+duckduckgo-search>=8.1.1
 pypdf>=4.3.1
 pdfplumber>=0.11.4
