@@ -1,5 +1,5 @@
 nonebot2[fastapi,httpx,websockets]>=2.3.0
-nonebot-adapter-onebot>=2.4.0
+nonebot-adapter-onebot>=2.4.6
 openai>=1.0.0
 httpx>=0.23.0
 websockets>=11.0.3
